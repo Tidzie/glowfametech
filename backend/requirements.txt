@@ -1,0 +1,10 @@
+# G.Empire Backend Dependencies
+Django>=5.1,<7.0
+djangorestframework>=3.15.0
+django-cors-headers>=4.3.0
+djangorestframework-simplejwt>=5.3.0
+drf-spectacular>=0.27.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+whitenoise>=6.6.0
+requests>=2.31.0
